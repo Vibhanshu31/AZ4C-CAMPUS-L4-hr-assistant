@@ -1,0 +1,26 @@
+
+[
+  {"question":"How many casual leave days are available annually?","section":"4.1","must_include":["6"]},
+  {"question":"How much earned leave is accrued every month?","section":"4.2","must_include":["1.25"]},
+  {"question":"What is the annual sick leave entitlement?","section":"4.3","must_include":["12"]},
+  {"question":"What is the weekly work from home limit?","section":"5.1","must_include":["3"]},
+  {"question":"Which weekday is the mandatory office anchor day?","section":"5.1","must_include":["Thursday"]},
+  {"question":"How much can employees claim monthly for home internet?","section":"5.3","must_include":["1000"]},
+  {"question":"What is the maximum chair and desk reimbursement?","section":"5.5","must_include":["5000"]},
+  {"question":"What is the hotel allowance limit for a G2 employee?","section":"6.2","must_include":["5000"]},
+  {"question":"How many days notice must a manager give?","section":"8.1","must_include":["120"]},
+  {"question":"What RAM specification is provided to software engineers?","section":"9.1","must_include":["32"]},
+  {"question":"What is the insurance coverage amount for parents?","section":"11.2","must_include":["200000"]},
+  {"question":"How many times the annual fixed salary is the term life cover?","section":"11.3","must_include":["3"]},
+  {"question":"What is the employee accident insurance coverage?","section":"11.4","must_include":["1000000"]},
+  {"question":"What is the maximum value of gifts employees may accept?","section":"12.1","must_include":["2500"]},
+  {"question":"Do employees need approval for paid freelance work?","section":"12.2","must_include":["written","approval"]},
+  {"question":"What is the duration of the probation period?","section":"13.1","must_include":["3 months"]},
+  {"question":"How much is the employee referral bonus?","section":"13.3","must_include":["20000"]},
+  {"question":"On which day is monthly salary paid?","section":"17.1","must_include":["last working day"]},
+  {"question":"What percentage of fixed pay is contributed to PF by the employee?","section":"17.3","must_include":["12"]},
+  {"question":"How many learning hours are available each year?","section":"18.1","must_include":["40"]},
+  {"question":"Does the company provide free gym membership?","section":null,"must_include":[]},
+  {"question":"Can employees bring pets into the office?","section":null,"must_include":[]},
+  {"question":"Does the company provide a swimming pool?","section":null,"must_include":[]}
+]
