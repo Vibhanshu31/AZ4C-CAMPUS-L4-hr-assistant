@@ -44,9 +44,42 @@ For example, the current work-from-home limit is 3 days per week, and the outdat
 
 ## 4. My Test Set and Accuracy
 
-I evaluated the HR Assistant using 23 questions.
+I created a test dataset containing 23 questions in `data/evaluation_qa.json`. It includes 20 questions covered by the handbook and 3 unsupported questions to test the HR fallback.
 
-### Evaluation Results
+### 4.1 Supported Questions and Expected Answers
+
+| Question | Expected answer | Section |
+|---|---|---|
+| How many casual leave days are available annually? | 6 days per leave year | 4.1 |
+| How much earned leave is accrued every month? | 1.25 days per completed month | 4.2 |
+| What is the annual sick leave entitlement? | 12 days per leave year | 4.3 |
+| What is the weekly work from home limit? | Up to 3 days per week | 5.1 |
+| Which weekday is the mandatory office anchor day? | Thursday | 5.1 |
+| How much can employees claim monthly for home internet? | ₹1,000 per month | 5.3 |
+| What is the maximum chair and desk reimbursement? | ₹5,000 once, with a receipt | 5.5 |
+| What is the hotel allowance limit for a G2 employee? | ₹5,000 per night | 6.2 |
+| How many days notice must a manager give? | 120 days | 8.1 |
+| What RAM specification is provided to software engineers? | 32 GB RAM | 9.1 |
+| What is the insurance coverage amount for parents? | ₹2,00,000 per year | 11.2 |
+| How many times the annual fixed salary is the term life cover? | 3 times annual fixed salary | 11.3 |
+| What is the employee accident insurance coverage? | ₹10,00,000 | 11.4 |
+| What is the maximum value of gifts employees may accept? | ₹2,500 or less | 12.1 |
+| Do employees need approval for paid freelance work? | Yes, written HR approval is required | 12.2 |
+| What is the duration of the probation period? | 3 months | 13.1 |
+| How much is the employee referral bonus? | ₹20,000 | 13.3 |
+| On which day is monthly salary paid? | Last working day of each month | 17.1 |
+| What percentage of fixed pay is contributed to PF by the employee? | 12% of basic salary | 17.3 |
+| How many learning hours are available each year? | At least 40 hours per calendar year | 18.1 |
+
+### 4.2 Unsupported Questions
+
+These questions are not covered by the handbook and should receive the response: "The handbook does not cover this. Please ask HR."
+
+1. Does the company provide free gym membership?
+2. Can employees bring pets into the office?
+3. Does the company provide a swimming pool?
+
+### 4.3 Evaluation Results
 
 | Measure | Result |
 |---|---|
@@ -58,32 +91,19 @@ I evaluated the HR Assistant using 23 questions.
 | Correct HR fallbacks | 3/3 |
 | Overall evaluation | 23/23 |
 
-### Automated Tests
+### 4.4 Automated Tests
 
-- Total tests: 16
+- Total automated tests: 16
 - Passed: 16
 - Failed: 0
 
-### Test Coverage
+Additional tests cover current versus outdated policies, alternative handbook paths, prompt injection, and unsupported questions.
 
-- Leave policies
-- Work from home
-- Reimbursements
-- Travel allowances
-- Notice periods
-- Employee benefits and insurance
-- Probation and referral bonuses
-- Salary and PF
-- Learning and development
-- Unsupported questions and HR fallback
-
-### Improvements
+### 4.5 Improvements and Limitations
 
 I improved targeted retrieval for earned leave accrual, weekly WFH limits, chair and desk reimbursement, and manager notice periods.
 
-### Limitations
-
-The current retrieval system uses keyword-based matching. It may struggle with unfamiliar wording. Future improvements could include BM25, vector search, semantic matching and confidence thresholds.
+The current retrieval system uses keyword-based matching. It may struggle with unfamiliar terminology or complex multi-part questions. Future improvements could include BM25, vector search, semantic matching, confidence thresholds, and a larger evaluation dataset.
 
 ## 5. References and Learning Resources
 
